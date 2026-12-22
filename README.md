@@ -29,7 +29,7 @@ rms_g=0.0712 peak_hz=50.0 peak_g=0.1003 alarm=0 lost=0
 ### System overview
 
 ```mermaid
-flowchart LR
+flowchart TB
     M["Vibrating<br/>machine"] --> S
 
     subgraph SENSOR["ADXL345"]
@@ -121,7 +121,7 @@ adxl345-vibration-monitor/
 ## 📈 Signal processing
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["256 samples<br/>Z axis"] --> B["Remove the mean<br/>(gravity)"]
     B --> C["RMS<br/>vibration level"]
     B --> D["Hann window"]
